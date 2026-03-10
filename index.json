@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://syllabuspro.base44.app/$1",
+      "permanent": true
+    }
+  ]
+}
